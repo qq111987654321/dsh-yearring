@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Yearring",
-    "description": "At around 65% context, asks the main model to rewrite the oldest ~15% of the conversation into a fresh summary card and replace that span; only the newest card is kept."
+    "description": "At about 68% context, the main model burns tool/game content into short summaries, then rolls old dialogue to about 40%; the detail card is a 28% sliding window."
   }
 }
