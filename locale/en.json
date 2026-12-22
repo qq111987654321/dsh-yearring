@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Yearring",
+    "description": "At around 65% context, asks the main model to rewrite the oldest ~15% of the conversation into a fresh summary card and replace that span; only the newest card is kept."
+  }
+}
