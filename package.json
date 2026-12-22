@@ -1,0 +1,50 @@
+{
+  "name": "dsh-yearring",
+  "version": "0.1.1",
+  "description": "At around 65% context, asks the main model to rewrite the oldest ~15% of the conversation into a new summary card and replace that span; each cycle discards the previous card and keeps only the newest 15%.",
+  "license": "MIT",
+  "author": "qq111987654321",
+  "homepage": "https://github.com/qq111987654321/dsh-yearring#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qq111987654321/dsh-yearring.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qq111987654321/dsh-yearring/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "context",
+    "rolling",
+    "summary",
+    "memory",
+    "yearring",
+    "session"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
